@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain-openai
+langchain-nvidia-ai-endpoints
+langchain-community
+langchain-text-splitters
+python-dotenv
+pypdf
+chromadb
